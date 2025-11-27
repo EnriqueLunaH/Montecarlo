@@ -1,0 +1,32 @@
+{
+  "model_name": "project_time_estimation",
+  "expression": "analysis + design + implementation + testing + deployment",
+  "deadline": 120.0,
+  "variables": [
+    {
+      "name": "analysis",
+      "distribution": "triangular",
+      "parameters": { "low": 10.0, "high": 25.0, "mode": 15.0 }
+    },
+    {
+      "name": "design",
+      "distribution": "triangular",
+      "parameters": { "low": 15.0, "high": 35.0, "mode": 25.0 }
+    },
+    {
+      "name": "implementation",
+      "distribution": "normal",
+      "parameters": { "mu": 40.0, "sigma": 10.0 }
+    },
+    {
+      "name": "testing",
+      "distribution": "uniform",
+      "parameters": { "min": 15.0, "max": 30.0 }
+    },
+    {
+      "name": "deployment",
+      "distribution": "constant",
+      "parameters": { "value": 5.0 }
+    }
+  ]
+}
